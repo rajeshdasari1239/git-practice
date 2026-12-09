@@ -2,3 +2,4 @@ My name is Rajesh.
 I am learning Git and GitHub.
 My career goal is Data Analyst.
 I am practising Git using VS Code.
+I am learning Git, GitHub and version control.
